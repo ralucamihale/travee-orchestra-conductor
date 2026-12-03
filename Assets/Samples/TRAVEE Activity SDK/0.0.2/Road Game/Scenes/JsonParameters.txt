@@ -1,0 +1,297 @@
+{
+    "inputParameters": [
+        {
+            "name": "BodySide",
+            "text": "Side",
+            "type": "list",
+            "value": [
+                {
+                    "text": [
+                        {
+                            "language": "en",
+                            "value": "Left"
+                        },
+                        {
+                            "language": "ro",
+                            "value": "Stânga"
+                        }
+                    ],
+                    "value": "0"
+                },
+                {
+                    "text": [
+                        {
+                            "language": "en",
+                            "value": "Right"
+                        },
+                        {
+                            "language": "ro",
+                            "value": "Dreapta"
+                        }
+                    ],
+                    "value": "1"
+                }
+            ],
+            "defaultValue": "0",
+            "isImplicit": true,
+            "observedEvents": [
+                {
+                    "name": "enable",
+                    "activeEventNames": [
+                        "onNoGameIsPlaying"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "IterationCount",
+            "text": [
+                {
+                    "language": "en",
+                    "value": "Iterations"
+                },
+                {
+                    "language": "ro",
+                    "value": "Iterații"
+                }
+            ],
+            "finalText": [
+                {
+                    "language": "en",
+                    "value": "roads"
+                },
+                {
+                    "language": "ro",
+                    "value": "drumuri"
+                }
+            ],
+            "type": "int",
+            "defaultValue": "1",
+            "minValue": "1",
+            "maxValue": "50",
+            "isImplicit": true,
+            "homeUseOnly": true
+        },
+        {
+            "name": "ChangeDirectionPointsCount",
+            "text": [
+                {
+                    "language": "en",
+                    "value": "Turns"
+                },
+                {
+                    "language": "ro",
+                    "value": "Întoarceri"
+                }
+            ],
+            "type": "int",
+            "defaultValue": "3",
+            "minValue": "0",
+            "maxValue": "10",
+            "runtimeUpdate": false,
+            "categoryName": "Road",
+            "allowHomeUseAdjustment": true,
+            "observedEvents": [
+                {
+                    "name": "enable",
+                    "activeEventNames": [
+                        "onNoGameIsPlaying"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "RoadWidth",
+            "text": [
+                {
+                    "language": "en",
+                    "value": "Width"
+                },
+                {
+                    "language": "ro",
+                    "value": "Lățime"
+                }
+            ],
+            "finalText": "cm",
+            "type": "int",
+            "defaultValue": "70",
+            "minValue": "30",
+            "maxValue": "100",
+            "runtimeUpdate": false,
+            "categoryName": "Size",
+            "allowHomeUseAdjustment": true,
+            "observedEvents": [
+                {
+                    "name": "enable",
+                    "activeEventNames": [
+                        "onNoGameIsPlaying"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "RoadHeight",
+            "text": [
+                {
+                    "language": "en",
+                    "value": "Height"
+                },
+                {
+                    "language": "ro",
+                    "value": "Înălțime"
+                }
+            ],
+            "finalText": "cm",   
+            "type": "int",
+            "defaultValue": "50",
+            "minValue": "1",
+            "maxValue": "100",
+            "runtimeUpdate": false,
+            "categoryName": "Size",
+            "allowHomeUseAdjustment": true,
+            "observedEvents": [
+                {
+                    "name": "enable",
+                    "activeEventNames": [
+                        "onNoGameIsPlaying"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "RoadSlope",
+            "text": [
+                {
+                    "language": "en",
+                    "value": "Slope"
+                },
+                {
+                    "language": "ro",
+                    "value": "Înclinare"
+                }
+            ],
+            "finalText": "°",
+            "type": "int",
+            "defaultValue": "90",
+            "minValue": "0",
+            "maxValue": "90",
+            "runtimeUpdate": true,
+            "categoryName": "Size",
+            "allowHomeUseAdjustment": true
+        },
+        {
+            "name": "OffsetX",
+            "text": "X",
+            "finalText": "cm",
+            "type": "int",
+            "defaultValue": "0",
+            "minValue": "-100",
+            "maxValue": "100",
+            "runtimeUpdate": true,
+            "categoryName": "Position",
+            "allowHomeUseAdjustment": true,
+            "homeUseText": "Orizontal"
+        },
+        {
+            "name": "OffsetY",
+            "text": "Y",
+            "finalText": "cm",
+            "type": "int",
+            "defaultValue": "0",
+            "minValue": "-100",
+            "maxValue": "100",
+            "runtimeUpdate": true,
+            "categoryName": "Position",
+            "allowHomeUseAdjustment": true,
+            "homeUseText": "Vertical"
+        },
+        {
+            "name": "DistanceZ",
+            "text": "Z",
+            "finalText": "cm",
+            "type": "int",
+            "defaultValue": "30",
+            "minValue": "0",
+            "maxValue": "150",
+            "runtimeUpdate": true,
+            "categoryName": "Position",
+            "allowHomeUseAdjustment": true,
+            "homeUseText": "Distanță"
+        }
+    ],
+    "inputParameterCategories": [
+        {
+            "name": "Road",
+            "text": [
+                {
+                    "language": "en",
+                    "value": "Road"
+                },
+                {
+                    "language": "ro",
+                    "value": "Drumul"
+                }
+            ]
+        },
+        {
+            "name": "Size",
+            "text": [
+                {
+                    "language": "en",
+                    "value": "Size"
+                },
+                {
+                    "language": "ro",
+                    "value": "Dimensiune"
+                }
+            ]
+        },
+        {
+            "name": "Position",
+            "text": [
+                {
+                    "language": "en",
+                    "value": "Position"
+                },
+                {
+                    "language": "ro",
+                    "value": "Poziție"
+                }
+            ]
+        }
+    ],
+    "outputParameters": [
+        {
+            "name": "TimpRezolvare",
+            "type": "int"
+        }
+    ],
+    "buttons" : [
+        {
+            "name": "startgame",
+            "text": "Start Game",
+            "type": "start",
+            "observedEvents": [
+                {
+                    "name": "show",
+                    "activeEventNames": [
+                        "onNoGameIsPlaying"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "stopgame",
+            "text": "Stop Game",
+            "type": "stop",
+            "observedEvents": [
+                {
+                    "name": "show",
+                    "activeEventNames": [
+                        "onGameIsPlaying"
+                    ]
+                }
+            ]
+        }
+    ]
+}
