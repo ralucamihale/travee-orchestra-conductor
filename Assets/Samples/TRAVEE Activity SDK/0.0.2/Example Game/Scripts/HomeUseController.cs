@@ -23,7 +23,6 @@ namespace ExampleGame
 
             // Game logic
             Debug.Log(_inputData.BodySide);
-            Debug.Log(_inputData.ExampleInt);
             Debug.Log(_inputData.ExampleBool);
             Debug.Log(_inputData.ExampleList);
 
@@ -36,7 +35,6 @@ namespace ExampleGame
 
             // Game logic
             Debug.Log(_inputData.BodySide);
-            Debug.Log(_inputData.ExampleInt);
             Debug.Log(_inputData.ExampleBool);
             Debug.Log(_inputData.ExampleList);
 
@@ -74,7 +72,6 @@ namespace ExampleGame
                     StartTime = _timerController.StartDateTime,
                     FinishTime = _timerController.FinishDateTime.Value,
                     BodySide = _inputData.BodySide.ToString(),
-                    ExampleInt = 100 /* Anything relevant to the outcome of the game session. */,
                     ExampleBool = true /* Anything relevant to the outcome of the game session. */,
                     ExampleList = new List<string>() { "Bine", "Foarte bine", "Excelent" } /* Anything relevant to the outcome of the game session. */
                 }
