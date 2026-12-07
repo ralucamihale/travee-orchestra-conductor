@@ -21,26 +21,41 @@ namespace ExampleGame
         /// </summary>
         private InputData _inputData;
 
+        [SerializeField] private ShapeController _shapeController;
+        [SerializeField] private MovementController _movementController;
+
+        private void OnEnable()
+        {
+            if (_movementController != null)
+                _movementController.OnGameCompleted += OnGameFinished;
+        }
+
+        private void OnDisable()
+        {
+            if (_movementController != null)
+                _movementController.OnGameCompleted -= OnGameFinished;
+        }
+
         public void Init(InputData inputData)
         {
             _inputData = inputData;
 
             // Game logic
             Debug.Log(_inputData.BodySide);
-            Debug.Log(_inputData.ExampleInt);
             Debug.Log(_inputData.ExampleBool);
             Debug.Log(_inputData.ExampleList);
 
+            _shapeController.GenerateShape(_inputData);
             _eventsManager.EventName = "onNoGameIsPlaying";
         }
 
         public void UpdateGame(InputData inputData)
         {
             _inputData = inputData;
+            _shapeController.GenerateShape(_inputData);
 
             // Game logic
             Debug.Log(_inputData.BodySide);
-            Debug.Log(_inputData.ExampleInt);
             Debug.Log(_inputData.ExampleBool);
             Debug.Log(_inputData.ExampleList);
         }
@@ -48,10 +63,11 @@ namespace ExampleGame
         public void StartGame()
         {
             _finishExercisePanelsController.Hide();
+            _shapeController.GenerateShape(_inputData);
+            _movementController.StartTracking(_inputData);
 
             // Game logic
             Debug.Log(_inputData.BodySide);
-            Debug.Log(_inputData.ExampleInt);
             Debug.Log(_inputData.ExampleBool);
             Debug.Log(_inputData.ExampleList);
 
@@ -62,7 +78,6 @@ namespace ExampleGame
             _outputDataController.SendNoteInformation(
                 "Start sesiune joc."
                 + " Body side: " + _inputData.BodySide + "."
-                + " ExampleInt: " + _inputData.ExampleInt + "."
                 + " ExampleBool: " + _inputData.ExampleBool + "."
                 + " ExampleList: " + _inputData.ExampleList + "."
             );
@@ -82,6 +97,8 @@ namespace ExampleGame
         {
             // Game logic
             // ...
+            _movementController.StopTracking();
+
 
             _finishExercisePanelsController.Show(FinishExercisePanelType.PANEL_TYPE_CLINICAL_USE);
 
@@ -92,8 +109,8 @@ namespace ExampleGame
             _outputDataController.SendNoteInformation(
                 "Stop sesiune joc. "
                 + "Timp execuție: " + _timerController.GameDuration.ToString("m' min 's' sec'") + ". "
-                + "ExampleInt: " + 100 + "." /* Anything relevant to the outcome of the game session. */
-                + "ExampleBool: " + true + "." /* Anything relevant to the outcome of the game session. */
+                + "Cicluri de mișcare completate: " + _movementController.CompletedCycles + "." /* Anything relevant to the outcome of the game session. */
+                + "Total puncte atinse: " + _movementController.TotalPointsTouched + "." /* Anything relevant to the outcome of the game session. */
                 + "ExampleList: " + (new List<string>() { "Bine", "Foarte bine", "Excelent" }).ToString() + "." /* Anything relevant to the outcome of the game session. */
             );
 
@@ -103,7 +120,6 @@ namespace ExampleGame
                     StartTime = _timerController.StartDateTime,
                     FinishTime = _timerController.FinishDateTime.Value,
                     BodySide = _inputData.BodySide.ToString(),
-                    ExampleInt = 100 /* Anything relevant to the outcome of the game session. */,
                     ExampleBool = true /* Anything relevant to the outcome of the game session. */,
                     ExampleList = new List<string>() { "Bine", "Foarte bine", "Excelent" } /* Anything relevant to the outcome of the game session. */
                 }
