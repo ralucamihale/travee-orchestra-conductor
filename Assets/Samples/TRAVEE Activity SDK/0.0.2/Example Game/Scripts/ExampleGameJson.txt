@@ -1,220 +1,179 @@
 ﻿{
-    "inputParameters": [
+  "inputParameters": [
+    {
+      "name": "BodySide",
+      "text": [
         {
-            "name": "BodySide",
-            "text": [
-                {
-                    "language": "en",
-                    "value": "Side"
-                },
-                {
-                    "language": "ro",
-                    "value": "Mână"
-                }
-            ],
-            "type": "list",
-            "value": [
-                {
-                    "text": [
-                        {
-                            "language": "en",
-                            "value": "Left"
-                        },
-                        {
-                            "language": "ro",
-                            "value": "Stânga"
-                        }
-                    ],
-                    "value": "0"
-                },
-                {
-                    "text": [
-                        {
-                            "language": "en",
-                            "value": "Right"
-                        },
-                        {
-                            "language": "ro",
-                            "value": "Dreapta"
-                        }
-                    ],
-                    "value": "1"
-                }
-            ],
-            "defaultValue": "0",
-            "isImplicit": true,
-            "runtimeUpdate": true
+          "language": "en",
+          "value": "Side"
         },
         {
-            "name": "IterationCount",
-            "text": [
-                {
-                    "language": "en",
-                    "value": "Iterations"
-                },
-                {
-                    "language": "ro",
-                    "value": "Iterații"
-                }
-            ],
-            "finalText": [
-                {
-                    "language": "en",
-                    "value": "games"
-                },
-                {
-                    "language": "ro",
-                    "value": "jocuri"
-                }
-            ],
-            "type": "int",
-            "defaultValue": "1",
-            "minValue": "1",
-            "maxValue": "200",
-            "isImplicit": true,
-            "homeUseOnly": true
-        },
-        {
-            "name": "ExampleInt",
-            "text": "Example int",
-            "type": "int",
-            "defaultValue": "1",
-            "minValue": "1",
-            "maxValue": "5",
-            "runtimeUpdate": true,
-            "categoryName": "ExampleCategory1",
-            "observedEvents": [
-                {
-                    "name": "show",
-                    "activeEventNames": [
-                        "onOption0Selected"
-                    ]
-                }
-            ]
-        },
-        {
-            "name": "ExampleBool",
-            "text": "Example Bool",
-            "type": "bool",
-            "defaultValue": false,
-            "categoryName": "ExampleCategory1",
-            "observedEvents": [
-                {
-                    "name": "enable",
-                    "activeEventNames": [
-                        "onNoGameIsPlaying"
-                    ]
-                }
-            ]
-        },
-        {
-            "name": "ExampleList",
-            "text": "Example List",
-            "type": "list",
-            "value": [
-                {
-                    "text": "Option 0",
-                    "value": "0"
-                },
-                {
-                    "text": "Option 1",
-                    "value": "1"
-                },
-                {
-                    "text": "Option 2",
-                    "value": "2"
-                }
-            ],
-            "defaultValue": "0",
-            "categoryName": "ExampleCategory2",
-            "emittedEvents": [
-                {
-                    "value": "0",
-                    "eventNames": [
-                        "onOption0Selected"
-                    ]
-                }
-            ]
+          "language": "ro",
+          "value": "Mână"
         }
-    ],
-    "inputParameterCategories": [
+      ],
+      "type": "list",
+      "value": [
         {
-            "name": "ExampleCategory1",
-            "text": [
-                {
-                    "language": "en",
-                    "value": "Example Category 1"
-                },
-                {
-                    "language": "ro",
-                    "value": "Exemplu categorie 1"
-                }
-            ]
+          "text": [
+            {
+              "language": "en",
+              "value": "Left"
+            },
+            {
+              "language": "ro",
+              "value": "Stânga"
+            }
+          ],
+          "value": "0"
         },
         {
-            "name": "ExampleCategory2",
-            "text": [
-                {
-                    "language": "en",
-                    "value": "Example Category 2"
-                },
-                {
-                    "language": "ro",
-                    "value": "Exemplu categorie 2"
-                }
-            ]
+          "text": [
+            {
+              "language": "en",
+              "value": "Right"
+            },
+            {
+              "language": "ro",
+              "value": "Dreapta"
+            }
+          ],
+          "value": "1"
         }
-    ],
-    "buttons": [
+      ],
+      "defaultValue": "0",
+      "isImplicit": true,
+      "runtimeUpdate": true
+    },
+    {
+      "name": "IterationCount",
+      "text": [
         {
-            "name": "startgame",
-            "text": "Start Game",
-            "type": "start",
-            "observedEvents": [
-                {
-                    "name": "show",
-                    "activeEventNames": [
-                        "onNoGameIsPlaying"
-                    ]
-                }
-            ]
+          "language": "en",
+          "value": "Iterations"
         },
         {
-            "name": "stopgame",
-            "text": "Stop Game",
-            "type": "stop",
-            "observedEvents": [
-                {
-                    "name": "show",
-                    "activeEventNames": [
-                        "onGameIsPlaying"
-                    ]
-                }
-            ]
+          "language": "ro",
+          "value": "Iterații"
         }
-    ],
-    "messages": [
+      ],
+      "finalText": [
         {
-            "name": "ExampleMessage",
-            "type": "info",
-            "text": [
-                {
-                    "language": "en",
-                    "value": "Option 0 is selected."
-                },
-                {
-                    "language": "ro",
-                    "value": "Este selectată opțiunea 0."
-                }
-            ],
-            "observedEvents": [
-                {
-                    "name": "show",
-                    "activeEventNames": [
-                        "onOption0Selected"
-                    ]
-                }
-            ]
+          "language": "en",
+          "value": "games"
+        },
+        {
+          "language": "ro",
+          "value": "jocuri"
         }
-    ]
+      ],
+      "type": "int",
+      "defaultValue": "1",
+      "minValue": "1",
+      "maxValue": "200",
+      "isImplicit": true,
+      "homeUseOnly": true
+    },
+    {
+      "name": "NumPoints",
+      "text": [
+        {
+          "language": "en",
+          "value": "Number of points"
+        },
+        {
+          "language": "ro",
+          "value": "Număr de puncte"
+        }
+      ],
+      "type": "int",
+      "defaultValue": "3",
+      "minValue": "2",
+      "maxValue": "4",
+      "runtimeUpdate": true,
+      "categoryName": "ShapeSettings"
+    },
+    {
+      "name": "ShapeWidth",
+      "text": [
+        {
+          "language": "en",
+          "value": "Shape width"
+        },
+        {
+          "language": "ro",
+          "value": "Lățime formă"
+        }
+      ],
+      "type": "int",
+      "defaultValue": "400",
+      "minValue": "150",
+      "maxValue": "800",
+      "runtimeUpdate": true,
+      "categoryName": "ShapeSettings"
+    },
+    {
+      "name": "ShapeHeight",
+      "text": [
+        {
+          "language": "en",
+          "value": "Shape height"
+        },
+        {
+          "language": "ro",
+          "value": "Înălțime formă"
+        }
+      ],
+      "type": "int",
+      "defaultValue": "400",
+      "minValue": "150",
+      "maxValue": "800",
+      "runtimeUpdate": true,
+      "categoryName": "ShapeSettings"
+    }
+  ],
+  "inputParameterCategories": [
+    {
+      "name": "ShapeSettings",
+      "text": [
+        {
+          "language": "en",
+          "value": "Shape Settings"
+        },
+        {
+          "language": "ro",
+          "value": "Setări formă"
+        }
+      ]
+    }
+  ],
+  "buttons": [
+    {
+      "name": "startgame",
+      "text": "Start Game",
+      "type": "start",
+      "observedEvents": [
+        {
+          "name": "show",
+          "activeEventNames": [
+            "onNoGameIsPlaying"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "stopgame",
+      "text": "Stop Game",
+      "type": "stop",
+      "observedEvents": [
+        {
+          "name": "show",
+          "activeEventNames": [
+            "onGameIsPlaying"
+          ]
+        }
+      ]
+    }
+  ],
+  "messages": []
 }

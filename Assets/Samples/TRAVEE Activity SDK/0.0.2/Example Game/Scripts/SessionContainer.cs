@@ -15,7 +15,10 @@ namespace ExampleGame
         /// <summary>
         /// Example int.
         /// </summary>
-        public int ExampleInt;
+        public int NumPoints;
+
+        public int ShapeHeight;
+        public int ShapeWidth;
 
         /// <summary>
         /// Example bool.
@@ -38,6 +41,11 @@ namespace ExampleGame
         /// with which the exercise is performed.
         /// </summary>
         public BodySide BodySide;
+
+        /// <summary>
+        /// Default attribute.
+        /// </summary>
+        public int IterationCount;
     }
 
     /// <summary>
@@ -47,7 +55,6 @@ namespace ExampleGame
     [Serializable]
     public class GameSessionOutputData : GameSessionOutputDataBase
     {
-        public int ExampleInt;
         public bool ExampleBool;
         public List<string> ExampleList;
     }
@@ -60,7 +67,6 @@ namespace ExampleGame
         /// <summary>
         /// Example int.
         /// </summary>
-        public int ExampleInt;
     }
 
     public class SessionContainer : SessionContainerBase
